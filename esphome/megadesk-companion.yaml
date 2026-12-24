@@ -20,7 +20,7 @@ external_components:
   #- source: components
   
   # Remote source, use this one unless you are developing.
-  - source: github://gcormier/megadesk_companion/esphome@main
+  - source: github://gcormier/megadesk_companion@main
     components: [ megadesk ]
     refresh: 120s
 
